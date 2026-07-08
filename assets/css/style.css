@@ -1,0 +1,68 @@
+/* MindConnect custom theme: blue/teal healthcare palette with soft
+   gradients, rounded cards, and subtle glassmorphism. */
+
+:root {
+    --mc-primary: #2563EB;
+    --mc-teal: #0D9488;
+    --mc-light-blue: #DBEAFE;
+    --mc-bg: #F8FAFC;
+}
+
+.stApp {
+    background: linear-gradient(180deg, #F0F9FF 0%, #F8FAFC 100%);
+}
+
+/* Rounded card containers */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 16px !important;
+    box-shadow: 0 2px 10px rgba(30, 58, 138, 0.06);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:hover {
+    box-shadow: 0 6px 18px rgba(30, 58, 138, 0.12);
+}
+
+/* Buttons */
+.stButton > button {
+    border-radius: 10px !important;
+    font-weight: 600;
+    transition: all 0.15s ease;
+}
+
+.stButton > button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+/* Primary buttons get the gradient */
+.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, var(--mc-primary), var(--mc-teal));
+    border: none;
+}
+
+/* Sidebar glassmorphism */
+section[data-testid="stSidebar"] {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border-right: 1px solid rgba(37, 99, 235, 0.08);
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background: white;
+    border-radius: 14px;
+    padding: 12px 16px;
+    box-shadow: 0 2px 8px rgba(30, 58, 138, 0.06);
+}
+
+/* Chat input */
+.stChatInput {
+    border-radius: 14px !important;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab"] {
+    border-radius: 10px 10px 0 0;
+    font-weight: 600;
+}
